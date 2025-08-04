@@ -1,0 +1,3 @@
+SELECT *
+FROM Contract
+WHERE end_date <= CURDATE() + INTERVAL 30 DAY;
